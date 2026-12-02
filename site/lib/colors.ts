@@ -32,6 +32,7 @@ export const COLORS: Record<string, { swatch: string; family: FamilyId }> = {
   бирюзовый: { swatch: "#3fbfc0", family: "green" },
   голубой: { swatch: "#9bb8cc", family: "green" },
   синий: { swatch: "#6c82a0", family: "green" },
+  "темно-синий": { swatch: "#22365d", family: "green" },
   розовый: { swatch: "#c07f8b", family: "pink" },
   "п роза": { swatch: "#c79a98", family: "pink" },
   персиковый: { swatch: "#f2c4ae", family: "pink" },
