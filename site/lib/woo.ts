@@ -442,6 +442,7 @@ export async function getWooProducts(): Promise<Product[] | null> {
       colors: sellable,
       description: items[0].p.description,
       composition: attr(items[0].p, "Состав")[0],
+      care: attr(items[0].p, "Уход")[0],
       source: "woo",
     });
   }

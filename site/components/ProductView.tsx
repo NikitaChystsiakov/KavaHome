@@ -465,7 +465,7 @@ export function ProductView({
             )}
             <details>
               <summary>Уход</summary>
-              <p>Стирка при 40–60 °C, без отбеливателей.</p>
+              <p>{p.care ?? "Стирка при 40–60 °C, без отбеливателей."}</p>
             </details>
             <details>
               <summary>Доставка и оплата</summary>

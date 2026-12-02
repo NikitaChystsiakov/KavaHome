@@ -73,6 +73,7 @@ export type Product = {
   description?: string;
   /** состав из админки («100% хлопок») */
   composition?: string;
+  care?: string;
   /** откуда товар: из WooCommerce или заглушка прототипа */
   source?: "woo" | "demo";
 };
