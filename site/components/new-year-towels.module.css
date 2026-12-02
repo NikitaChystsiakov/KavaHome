@@ -1,0 +1,37 @@
+.section {
+  padding: clamp(24px, 5vh, 60px) clamp(12px, 3vw, 36px);
+  scroll-margin-top: 64px;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: clamp(16px, 3vh, 30px);
+  font-family: var(--serif);
+  font-size: clamp(32px, 5vw, 58px);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(8px, 2vw, 20px);
+  width: min(100%, 800px, max(440px, calc((100svh - 220px) * 1.5)));
+  margin-inline: auto;
+}
+
+.link {
+  display: grid;
+  gap: 8px;
+  text-underline-offset: 0.26em;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.link img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
